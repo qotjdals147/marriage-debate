@@ -41,6 +41,14 @@ LD_LIBRARY_PATH=/workspace/lib/usr/lib/x86_64-linux-gnu python3 tools/render_che
 - 최초: 대시보드 → Workers & Pages → `pages/new/upload` → zip 업로드 → Deploy site
 - 갱신: 프로젝트 → **Create deployment** → zip 업로드 → Save and deploy
 
+## 배포 이력 · 분석
+
+- 2026-12-14 21:25 KST 최초 배포(Cloudflare Pages `marriage-debate`, `pages.new/upload` zip) → 21:28 Web Analytics 비콘 추가 재배포
+- Cloudflare Web Analytics 사이트 등록(JS Snippet), 토큰 `43c0401ac45e4599ba749fb2e5e543e6` — `index.html`의 `</body>` 앞 비콘
+- 광고 슬롯이 채워지지 않으면(`data-ad-status="unfilled"`) `.ad`가 접혀 빈 공간이 남지 않는다
+- 애드센스: `comsensei147@gmail.com` / `pub-1889583966867923`에 사이트 등록 → AdSense 코드 스니펫으로 소유권 확인 → 검토 요청 완료(2026-12-14 21:29 KST, `준비 중`·`리뷰가 요청됨`)
+- 라이브 검증(`tools/live_check.py`): 105개 로드·105개 고유 사연 완주·투표·딥링크·정적 파일 200·가로 오버플로 0
+
 ## 원칙
 
 - 개인정보 없음: 회원가입·결제·서버 전송 없음. 기록은 브라우저 localStorage에만.
